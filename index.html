@@ -395,6 +395,18 @@ footer{border-top:1px solid var(--line);padding:4rem 6% 2rem;background:var(--bg
   .logo-tag{font-size:0.44rem;letter-spacing:0.16em;}
   .fbottom{flex-direction:column;align-items:flex-start;gap:0.5rem;}
 }
+
+.recent-work{padding:7rem 0;}
+.rw-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1rem;margin-bottom:2.4rem;}
+.rw-tile{background:var(--bg3);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;aspect-ratio:1;}
+.rw-tile img{width:100%;height:100%;object-fit:cover;}
+.rw-cta{text-align:center;}
+@media(max-width:900px){
+  .rw-grid{grid-template-columns:repeat(3,1fr);}
+}
+@media(max-width:560px){
+  .rw-grid{grid-template-columns:repeat(2,1fr);gap:0.7rem;}
+}
 </style>
 </head>
 <body>
@@ -413,6 +425,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <ul class="nlinks">
         <li><a href="#services">Services</a></li>
         <li><a href="packages.html">Packages</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
         <li><a href="#results">Results</a></li>
         <li><a href="#why">Why Us</a></li>
         <li><a href="#process">Process</a></li>
@@ -431,6 +444,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="mnav" id="mnav">
   <a href="#services">Services</a>
   <a href="packages.html">Packages</a>
+  <a href="portfolio.html">Portfolio</a>
   <a href="#results">Results</a>
   <a href="#why">Why Us</a>
   <a href="#process">Process</a>
@@ -540,6 +554,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p class="wcdesc">Leads in 7 days through precision targeting and AI-backed acquisition with near-zero wasted spend.</p>
           <div class="wcmetric">CPL ~$2.00 &middot; 7 Days</div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="recent-work" id="recent-work">
+    <div class="wrap">
+      <div class="shead reveal">
+        <p class="stag">Our Work</p>
+        <h2 class="stitle">Recent <em>Projects</em></h2>
+        <p class="sdesc">Branding, social media, websites and client work. A small sample of what we've shipped.</p>
+      </div>
+      <div class="rw-grid">
+        <div class="rw-tile reveal"><img src="assets/portfolio/images/logos/01-misfit.webp" width="475" height="461" alt="Misfit logo" loading="lazy" decoding="async"></div>
+        <div class="rw-tile reveal"><img src="assets/portfolio/images/branding/02-aksent-london-stationery-set.webp" width="846" height="749" alt="Aksent London stationery set" loading="lazy" decoding="async"></div>
+        <div class="rw-tile reveal"><img src="assets/portfolio/images/social-campaign-creatives/01.webp" width="656" height="655" alt="Zebaish Happy Father's Day social post" loading="lazy" decoding="async"></div>
+        <div class="rw-tile reveal"><img src="assets/portfolio/images/social-fashion-feeds/01.webp" width="743" height="743" alt="Instagram feed mockup with mega sale posts" loading="lazy" decoding="async"></div>
+        <div class="rw-tile reveal"><img src="assets/portfolio/images/websites/01-horizon-usa.webp" width="899" height="538" alt="Horizon USA homepage screenshot" loading="lazy" decoding="async"></div>
+        <div class="rw-tile reveal"><img src="assets/portfolio/images/social-interiors/01.webp" width="633" height="633" alt="Dazeen International custom kitchen interior" loading="lazy" decoding="async"></div>
+      </div>
+      <div class="rw-cta reveal">
+        <a href="portfolio.html" class="bs">View Full Portfolio</a>
       </div>
     </div>
   </section>
@@ -980,6 +1015,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="#process">Our Process</a>
         <a href="#faq">FAQ</a>
         <a href="packages.html">Packages</a>
+        <a href="portfolio.html">Portfolio</a>
         <a href="policy.html">Policies</a>
         <a href="#contact">Contact</a>
       </div>
